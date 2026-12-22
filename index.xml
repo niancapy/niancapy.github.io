@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:20:33 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:47:59 +0800</lastBuildDate>
     <atom:link href="https://blog.nuonian.top/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 迭代开发项目脚手架架构指南：标杆实践拆解与通用初始化启动包</title>
+      <link>https://blog.nuonian.top/2026/12/ai-iterative-dev-scaffold-guide/</link>
+      <pubDate>Tue, 22 Dec 2026 13:44:56 +0800</pubDate>
+      <guid>https://blog.nuonian.top/2026/12/ai-iterative-dev-scaffold-guide/</guid>
+      <description>深度拆解 yetone/magpie、stablyai/orca、multica-ai/multica、makecindy/cindy 与 Harness 工程的 AI 协作脚手架实践，提炼「极瘦冷启动 &#43; 按需加载 &#43; 痛点驱动长肉」核心方法论，并提供工具无关的 Day 1 通用初始化启动包与落地 Checklist。</description>
+    </item>
     <item>
       <title>nvm 完整使用指南：多版本 Node.js 安装、切换与项目自动管理</title>
       <link>https://blog.nuonian.top/2026/12/nvm-usage-guide/</link>
