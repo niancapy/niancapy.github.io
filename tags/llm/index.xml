@@ -11,14 +11,14 @@
     </image>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:47:59 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:07:33 +0800</lastBuildDate>
     <atom:link href="https://blog.nuonian.top/tags/llm/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>AI 迭代开发项目脚手架架构指南：标杆实践拆解与通用初始化启动包</title>
+      <title>AI 迭代项目的仓库脚手架</title>
       <link>https://blog.nuonian.top/2026/12/ai-iterative-dev-scaffold-guide/</link>
       <pubDate>Tue, 22 Dec 2026 13:44:56 +0800</pubDate>
       <guid>https://blog.nuonian.top/2026/12/ai-iterative-dev-scaffold-guide/</guid>
-      <description>深度拆解 yetone/magpie、stablyai/orca、multica-ai/multica、makecindy/cindy 与 Harness 工程的 AI 协作脚手架实践，提炼「极瘦冷启动 &#43; 按需加载 &#43; 痛点驱动长肉」核心方法论，并提供工具无关的 Day 1 通用初始化启动包与落地 Checklist。</description>
+      <description>拆解 magpie、orca、multica、cindy 与 Harness 工程的 AI 协作约束机制，整理一套工具无关、冷启动极瘦的 Day 1 仓库脚手架与接入清单。</description>
     </item>
     <item>
       <title>Hermes Agent Skill 系统说明文档</title>

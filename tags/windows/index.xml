@@ -11,14 +11,14 @@
     </image>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:20:33 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:07:33 +0800</lastBuildDate>
     <atom:link href="https://blog.nuonian.top/tags/windows/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>nvm 完整使用指南：多版本 Node.js 安装、切换与项目自动管理</title>
+      <title>nvm 使用指南</title>
       <link>https://blog.nuonian.top/2026/12/nvm-usage-guide/</link>
       <pubDate>Tue, 15 Dec 2026 17:15:35 +0800</pubDate>
       <guid>https://blog.nuonian.top/2026/12/nvm-usage-guide/</guid>
-      <description>涵盖 Linux、macOS、WSL 与 Windows 平台的 nvm 完整使用指南，包括安装与初始化、国内镜像加速、日常核心命令速查、.nvmrc 自动切换、全局包迁移、Corepack 使用以及常见问题排查。</description>
+      <description>涵盖 nvm-sh/nvm 与 nvm-windows 选型、安装与国内镜像、常用命令、.nvmrc 自动切换、全局包迁移及 WSL/Windows 常见坑位。</description>
     </item>
   </channel>
 </rss>
